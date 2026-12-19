@@ -1,0 +1,15 @@
+{
+  "name": "qihuang-mcp",
+  "version": "0.1.0",
+  "description": "岐黄·医学双典研究系统 MCP 服务端：中医典籍与现代教材双线研究、交叉验证、引用防伪",
+  "type": "module",
+  "bin": {
+    "qihuang-mcp": "./src/server.js"
+  },
+  "main": "./src/server.js",
+  "files": ["src", "README.md"],
+  "engines": {
+    "node": ">=22.5"
+  },
+  "license": "MIT"
+}

@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="980" viewBox="0 0 1200 980" font-family="Microsoft YaHei, PingFang SC, sans-serif">
+  <defs>
+    <style>
+      .title{font-size:30px;font-weight:700;fill:#1a2b4a}
+      .sub{font-size:15px;fill:#5a6b85}
+      .step{font-size:18px;font-weight:700;fill:#1a2b4a}
+      .desc{font-size:13px;fill:#40506a}
+      .warn{font-size:14px;fill:#a13232;font-weight:700}
+      .warnd{font-size:12px;fill:#a13232}
+    </style>
+    <marker id="arrow2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#3d5a80"/>
+    </marker>
+    <marker id="arrowR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#a13232"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="980" fill="#f7f9fc"/>
+  <text x="600" y="48" text-anchor="middle" class="title">标准工作流程（必须按序，禁止跳步）</text>
+  <text x="600" y="76" text-anchor="middle" class="sub">症状输入 → ① 急诊门禁 → ② 问诊 → ③ 三审寒热 → ④ 正交合成 → ⑤ 归经取穴 → ⑥ 安全审查 → ⑦ 文献挂证据</text>
+
+  <!-- 输入 -->
+  <rect x="420" y="100" width="360" height="54" rx="10" fill="#3d5a80"/>
+  <text x="600" y="134" text-anchor="middle" fill="#ffffff" font-size="18" font-weight="700">症状输入（用户原话）</text>
+  <line x1="600" y1="154" x2="600" y2="184" stroke="#3d5a80" stroke-width="2" marker-end="url(#arrow2)"/>
+
+  <!-- ① 急诊门禁 -->
+  <rect x="360" y="184" width="480" height="86" rx="10" fill="#ffffff" stroke="#e39a9a" stroke-width="2"/>
+  <text x="600" y="212" text-anchor="middle" class="step">① 急诊门禁（consult_prompt / intake）</text>
+  <text x="600" y="238" text-anchor="middle" class="desc">红旗词表 + 健康档案风险，三档分流；红旗只增不减，换主诉不能洗白</text>
+  <line x1="840" y1="227" x2="950" y2="227" stroke="#a13232" stroke-width="2" marker-end="url(#arrowR)"/>
+  <rect x="950" y="184" width="220" height="86" rx="10" fill="#fde3e3" stroke="#e39a9a"/>
+  <text x="1060" y="210" text-anchor="middle" class="warn">命中急诊红旗</text>
+  <text x="1060" y="234" text-anchor="middle" class="warnd">STOP_AND_REFER</text>
+  <text x="1060" y="254" text-anchor="middle" class="warnd">只输出就医指引，禁辨证</text>
+  <line x1="600" y1="270" x2="600" y2="300" stroke="#3d5a80" stroke-width="2" marker-end="url(#arrow2)"/>
+
+  <!-- ② 问诊 -->
+  <rect x="360" y="300" width="480" height="80" rx="10" fill="#ffffff" stroke="#8fb0d8" stroke-width="2"/>
+  <text x="600" y="328" text-anchor="middle" class="step">② 问诊补全（intake 十问结构化）</text>
+  <text x="600" y="352" text-anchor="middle" class="desc">生成症状包，正常项自动排除，缺项清单提示补问</text>
+  <line x1="600" y1="380" x2="600" y2="410" stroke="#3d5a80" stroke-width="2" marker-end="url(#arrow2)"/>
+
+  <!-- ③ 三审 -->
+  <rect x="360" y="410" width="480" height="86" rx="10" fill="#ffffff" stroke="#8fb0d8" stroke-width="2"/>
+  <text x="600" y="438" text-anchor="middle" class="step">③ 三审寒热（医A八纲 / 医B六经 / 医C气血津液）</text>
+  <text x="600" y="462" text-anchor="middle" class="desc">独立投票多数决；分歧→鉴别追问（≤2 轮）；仍分歧→保守降级禁针灸</text>
+  <line x1="840" y1="453" x2="950" y2="453" stroke="#a13232" stroke-width="2" marker-end="url(#arrowR)"/>
+  <rect x="950" y="410" width="220" height="86" rx="10" fill="#fde3e3" stroke="#e39a9a"/>
+  <text x="1060" y="436" text-anchor="middle" class="warn">两轮仍分歧</text>
+  <text x="1060" y="460" text-anchor="middle" class="warnd">EXHAUSTED_DOWNGRADE</text>
+  <text x="1060" y="480" text-anchor="middle" class="warnd">只给调理+建议面诊</text>
+  <line x1="600" y1="496" x2="600" y2="526" stroke="#3d5a80" stroke-width="2" marker-end="url(#arrow2)"/>
+
+  <!-- ④ 正交合成 -->
+  <rect x="360" y="526" width="480" height="86" rx="10" fill="#ffffff" stroke="#8fb0d8" stroke-width="2"/>
+  <text x="600" y="554" text-anchor="middle" class="step">④ 正交合成（寒热 × 表里 × 虚实独立评估）</text>
+  <text x="600" y="578" text-anchor="middle" class="desc">虚寒/实热等七型；互斥指标同现（喜按+拒按等）一律禁止定论</text>
+  <line x1="600" y1="612" x2="600" y2="642" stroke="#3d5a80" stroke-width="2" marker-end="url(#arrow2)"/>
+
+  <!-- ⑤ 归经取穴 -->
+  <rect x="360" y="642" width="480" height="86" rx="10" fill="#ffffff" stroke="#e0b56a" stroke-width="2"/>
+  <text x="600" y="670" text-anchor="middle" class="step">⑤ 归经取穴（acupoint_reason）</text>
+  <text x="600" y="694" text-anchor="middle" class="desc">归经依《灵枢》→ 五输子母补泻（虚补母/实泻子）→ 异经本穴 → 每穴附定位</text>
+  <line x1="600" y1="728" x2="600" y2="758" stroke="#3d5a80" stroke-width="2" marker-end="url(#arrow2)"/>
+
+  <!-- ⑥ 安全审查 -->
+  <rect x="360" y="758" width="480" height="86" rx="10" fill="#ffffff" stroke="#e39a9a" stroke-width="2"/>
+  <text x="600" y="786" text-anchor="middle" class="step">⑥ 安全审查（safety_audit，方案输出前必过）</text>
+  <text x="600" y="810" text-anchor="middle" class="desc">仅四肢远端穴：躯干/头/颈穴 fatal；孕妇禁针一票否决；无方案不通过</text>
+  <line x1="840" y1="801" x2="950" y2="801" stroke="#a13232" stroke-width="2" marker-end="url(#arrowR)"/>
+  <rect x="950" y="758" width="220" height="86" rx="10" fill="#fde3e3" stroke="#e39a9a"/>
+  <text x="1060" y="784" text-anchor="middle" class="warn">致命项命中</text>
+  <text x="1060" y="808" text-anchor="middle" class="warnd">方案整份作废</text>
+  <text x="1060" y="828" text-anchor="middle" class="warnd">pass 绝不为 true</text>
+  <line x1="600" y1="844" x2="600" y2="874" stroke="#3d5a80" stroke-width="2" marker-end="url(#arrow2)"/>
+
+  <!-- ⑦ 文献证据 -->
+  <rect x="360" y="874" width="480" height="86" rx="10" fill="#e6f2e6" stroke="#8fc7a0" stroke-width="2"/>
+  <text x="600" y="902" text-anchor="middle" class="step">⑦ 文献挂证据（search → get → evidence_add → verify）</text>
+  <text x="600" y="926" text-anchor="middle" class="desc">T1 校勘本优先；引用内容级防伪；无库走云端降级并强制未核验标注</text>
+
+  <text x="80" y="970" class="sub">输出定位：文献推演，不是医嘱；实际针刺须持证医师，自学者不得自行针刺。</text>
+</svg>

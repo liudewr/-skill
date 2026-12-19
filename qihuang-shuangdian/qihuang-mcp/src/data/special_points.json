@@ -1,0 +1,98 @@
+{
+  "version": "0.1",
+  "updated": "2026-12-19",
+  "note": "特定穴标准数据。原穴出处《灵枢·九针十二原》《难经·六十六难》；络穴《灵枢·经脉》；背俞募穴《难经·六十七难》「阴病行阳，阳病行阴」；八脉交会穴《针灸指南》/窦汉卿体系；下合穴《灵枢·邪气脏腑病形》「合治内腑」；八会穴《难经·四十五难》；郄穴《针灸甲乙经》。",
+  "yuan_luo": {
+    "note": "原络配穴（主客原络配穴法）：取本经原穴为主，配表里经络穴为客，主治本经及表里经同病。",
+    "meridians": [
+      { "meridian": "手太阴肺经", "yuan": "太渊", "luo": "列缺", "pair_meridian": "手阳明大肠经", "pair_yuan": "合谷", "pair_luo": "偏历" },
+      { "meridian": "手阳明大肠经", "yuan": "合谷", "luo": "偏历", "pair_meridian": "手太阴肺经", "pair_yuan": "太渊", "pair_luo": "列缺" },
+      { "meridian": "足阳明胃经", "yuan": "冲阳", "luo": "丰隆", "pair_meridian": "足太阴脾经", "pair_yuan": "太白", "pair_luo": "公孙" },
+      { "meridian": "足太阴脾经", "yuan": "太白", "luo": "公孙", "pair_meridian": "足阳明胃经", "pair_yuan": "冲阳", "pair_luo": "丰隆" },
+      { "meridian": "手少阴心经", "yuan": "神门", "luo": "通里", "pair_meridian": "手太阳小肠经", "pair_yuan": "腕骨", "pair_luo": "支正" },
+      { "meridian": "手太阳小肠经", "yuan": "腕骨", "luo": "支正", "pair_meridian": "手少阴心经", "pair_yuan": "神门", "pair_luo": "通里" },
+      { "meridian": "足太阳膀胱经", "yuan": "京骨", "luo": "飞扬", "pair_meridian": "足少阴肾经", "pair_yuan": "太溪", "pair_luo": "大钟" },
+      { "meridian": "足少阴肾经", "yuan": "太溪", "luo": "大钟", "pair_meridian": "足太阳膀胱经", "pair_yuan": "京骨", "pair_luo": "飞扬" },
+      { "meridian": "手厥阴心包经", "yuan": "大陵", "luo": "内关", "pair_meridian": "手少阳三焦经", "pair_yuan": "阳池", "pair_luo": "外关" },
+      { "meridian": "手少阳三焦经", "yuan": "阳池", "luo": "外关", "pair_meridian": "手厥阴心包经", "pair_yuan": "大陵", "pair_luo": "内关" },
+      { "meridian": "足少阳胆经", "yuan": "丘墟", "luo": "光明", "pair_meridian": "足厥阴肝经", "pair_yuan": "太冲", "pair_luo": "蠡沟" },
+      { "meridian": "足厥阴肝经", "yuan": "太冲", "luo": "蠡沟", "pair_meridian": "足少阳胆经", "pair_yuan": "丘墟", "pair_luo": "光明" }
+    ],
+    "extra_luo": [
+      { "name": "长强", "type": "督脉络穴" },
+      { "name": "鸠尾", "type": "任脉络穴" },
+      { "name": "大包", "type": "脾之大络" }
+    ]
+  },
+  "shu_mu": {
+    "note": "俞募配穴：背俞穴（脏气输注于背）+ 腹募穴（脏气结聚于胸腹），同一脏腑前后配穴。阴病行阳、阳病行阴。",
+    "zangfu": [
+      { "zangfu": "肺", "shu": "肺俞", "mu": "中府" },
+      { "zangfu": "大肠", "shu": "大肠俞", "mu": "天枢" },
+      { "zangfu": "胃", "shu": "胃俞", "mu": "中脘" },
+      { "zangfu": "脾", "shu": "脾俞", "mu": "章门" },
+      { "zangfu": "心", "shu": "心俞", "mu": "巨阙" },
+      { "zangfu": "小肠", "shu": "小肠俞", "mu": "关元" },
+      { "zangfu": "膀胱", "shu": "膀胱俞", "mu": "中极" },
+      { "zangfu": "肾", "shu": "肾俞", "mu": "京门" },
+      { "zangfu": "心包", "shu": "厥阴俞", "mu": "膻中" },
+      { "zangfu": "三焦", "shu": "三焦俞", "mu": "石门" },
+      { "zangfu": "胆", "shu": "胆俞", "mu": "日月" },
+      { "zangfu": "肝", "shu": "肝俞", "mu": "期门" }
+    ]
+  },
+  "bamai": {
+    "note": "八脉交会穴（窦汉卿体系）：八穴通奇经八脉，两两相配分治四组病位。与子午流注的纳甲/纳子法、灵龟八法（以八穴配八卦按时开穴）同源而异用，不可混为一谈。",
+    "pairs": [
+      { "points": ["公孙", "内关"], "vessels": ["冲脉", "阴维脉"], "indication": "心、胸、胃疾患" },
+      { "points": ["后溪", "申脉"], "vessels": ["督脉", "阳跷脉"], "indication": "目内眦、颈项、耳、肩部疾患" },
+      { "points": ["足临泣", "外关"], "vessels": ["带脉", "阳维脉"], "indication": "目锐眦、耳后、颊、颈、肩部疾患" },
+      { "points": ["列缺", "照海"], "vessels": ["任脉", "阴跷脉"], "indication": "肺系、咽喉、胸膈疾患" }
+    ]
+  },
+  "xiahe": {
+    "note": "下合穴：六腑之气下合于足三阳经的六个穴，合治内腑（《灵枢·邪气脏腑病形》）。",
+    "points": [
+      { "fu": "胃", "point": "足三里" },
+      { "fu": "大肠", "point": "上巨虚" },
+      { "fu": "小肠", "point": "下巨虚" },
+      { "fu": "膀胱", "point": "委中" },
+      { "fu": "三焦", "point": "委阳" },
+      { "fu": "胆", "point": "阳陵泉" }
+    ]
+  },
+  "bahui": {
+    "note": "八会穴：脏、腑、气、血、筋、脉、骨、髓之气所会聚（《难经·四十五难》）。",
+    "points": [
+      { "type": "脏会", "point": "章门" },
+      { "type": "腑会", "point": "中脘" },
+      { "type": "气会", "point": "膻中" },
+      { "type": "血会", "point": "膈俞" },
+      { "type": "筋会", "point": "阳陵泉" },
+      { "type": "脉会", "point": "太渊" },
+      { "type": "骨会", "point": "大杼" },
+      { "type": "髓会", "point": "绝骨（悬钟）" }
+    ]
+  },
+  "xi": {
+    "note": "郄穴：经气深聚之处，主治本经急性病痛（阴经郄穴兼治血证）。",
+    "points": [
+      { "meridian": "手太阴肺经", "point": "孔最" },
+      { "meridian": "手阳明大肠经", "point": "温溜" },
+      { "meridian": "足阳明胃经", "point": "梁丘" },
+      { "meridian": "足太阴脾经", "point": "地机" },
+      { "meridian": "手少阴心经", "point": "阴郄" },
+      { "meridian": "手太阳小肠经", "point": "养老" },
+      { "meridian": "足太阳膀胱经", "point": "金门" },
+      { "meridian": "足少阴肾经", "point": "水泉" },
+      { "meridian": "手厥阴心包经", "point": "郄门" },
+      { "meridian": "手少阳三焦经", "point": "会宗" },
+      { "meridian": "足少阳胆经", "point": "外丘" },
+      { "meridian": "足厥阴肝经", "point": "中都" },
+      { "meridian": "阴跷脉", "point": "交信" },
+      { "meridian": "阳跷脉", "point": "跗阳" },
+      { "meridian": "阴维脉", "point": "筑宾" },
+      { "meridian": "阳维脉", "point": "阳交" }
+    ]
+  }
+}

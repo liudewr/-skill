@@ -1,0 +1,24 @@
+﻿# 岐黄·医学双典研究系统 —— DSH MCP 接入补丁
+#
+# 把本地的 qihuang-mcp 服务以 stdio 方式挂进 DSH，工具会以
+# `mcp__qihuang__<tool>` 的形式出现（serverName: qihuang）。
+#
+# 与 mingyu 的做法一致：用 DSH 运行时自带的 Node 启动，不依赖 PATH 上的 npm/npx。
+# 注意：DSH 只把 content 字段投射给模型。本服务的每个工具都会把完整结果写进
+# content.text（结构化结果同时放 structuredContent），无需 proxy 中转。
+#
+# 安装：把本文件插入 profile 的 cordis.patch.yml（或用 plugin_manager 装成 bundle）。
+
+- insert:
+    - id: qihuang-mcp
+      name: '@deepseek-ai/dsh-mcp-client'
+      config:
+        serverName: qihuang
+        transport: stdio
+        command: '<DSH运行时node.exe>'
+        args:
+          - '<项目根>\qihuang-mcp\src\server.js'
+        cwd: '<项目根>'
+        startupTimeoutMs: 30000
+        toolCallTimeoutMs: 60000
+        failOnStartupError: false

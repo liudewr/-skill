@@ -1,0 +1,476 @@
+{
+  "version": "0.1",
+  "updated": "2026-12-19",
+  "groups": {
+    "classic": {
+      "label": "中医典籍",
+      "weight": 0.5,
+      "subgroups": {
+        "origin": {
+          "label": "原典",
+          "weight_in_group": 0.5
+        },
+        "annotated": {
+          "label": "校注本",
+          "weight_in_group": 0.15
+        },
+        "textbook": {
+          "label": "中医教材",
+          "weight_in_group": 0.35
+        }
+      }
+    },
+    "modern": {
+      "label": "现代医学",
+      "weight": 0.5,
+      "subgroups": {
+        "textbook": {
+          "label": "西医规划教材",
+          "weight_in_group": 0.4
+        },
+        "guideline": {
+          "label": "临床指南",
+          "weight_in_group": 0.35
+        },
+        "review": {
+          "label": "系统综述/文献",
+          "weight_in_group": 0.25
+        }
+      }
+    }
+  },
+  "sources": [
+    {
+      "id": "C-01",
+      "group": "classic",
+      "subgroup": "origin",
+      "title": "黄帝内经·灵枢",
+      "abbr": "灵枢",
+      "era": "战国—汉",
+      "level": "T1",
+      "status": "have",
+      "locator_style": "篇名（如「经脉」「九针十二原」「本输」）",
+      "worth": "经络循行、九针、五俞穴、刺法、禁刺",
+      "access": [
+        "ctext.org",
+        "zh.wikisource.org"
+      ],
+      "for_acupuncture": true,
+      "note": "针灸第一原典。多数取穴规则的源头。",
+      "local_note": "T1 灵枢经 132 段（单源本）+ T2 语料 2571 条"
+    },
+    {
+      "id": "C-02",
+      "group": "classic",
+      "subgroup": "origin",
+      "title": "黄帝内经·素问",
+      "abbr": "素问",
+      "era": "战国—汉",
+      "level": "T1",
+      "status": "have",
+      "locator_style": "篇名（如「阴阳应象大论」「咳论」「痹论」）",
+      "worth": "阴阳、藏象、病机、治则",
+      "access": [
+        "ctext.org",
+        "zh.wikisource.org"
+      ],
+      "for_acupuncture": true,
+      "note": "理论框架来源。辨证必引。",
+      "local_note": "T1 黄帝内经素问 163 段（多源验证本）+ T2 语料 2929 条"
+    },
+    {
+      "id": "C-03",
+      "group": "classic",
+      "subgroup": "origin",
+      "title": "难经",
+      "abbr": "难经",
+      "era": "汉",
+      "level": "T1",
+      "status": "have",
+      "locator_style": "第 N 难（共 81 难）",
+      "worth": "脉学、经络、五俞、补泻（六十九难子母补泻、四十五难八会）",
+      "access": [
+        "ctext.org",
+        "zh.wikisource.org"
+      ],
+      "for_acupuncture": true,
+      "note": "取穴规则「虚则补其母」的出处。",
+      "local_note": "T1 八十一难经 82 条（单源本）+ T2 语料 851 条"
+    },
+    {
+      "id": "C-04",
+      "group": "classic",
+      "subgroup": "origin",
+      "title": "针灸甲乙经",
+      "abbr": "甲乙经",
+      "era": "晋·皇甫谧 282",
+      "level": "T1",
+      "status": "have",
+      "locator_style": "卷·篇（如「卷三·诸穴」）",
+      "worth": "现存最早针灸专著，349 穴定位与归经",
+      "access": [
+        "ctext.org",
+        "zh.wikisource.org"
+      ],
+      "for_acupuncture": true,
+      "note": "穴位归经的权威源头之一。",
+      "local_note": "T1 针灸甲乙经 227 段 138 篇（TCM-Ancient-Books 单源文本，含卷三诸穴 349 穴）+ T2 语料 40 条"
+    },
+    {
+      "id": "C-05",
+      "group": "classic",
+      "subgroup": "origin",
+      "title": "针灸大成",
+      "abbr": "大成",
+      "era": "明·杨继洲 1601",
+      "level": "T1",
+      "status": "have",
+      "locator_style": "卷·篇（如「卷四·九针论」「卷七·经脉」）",
+      "worth": "针灸集大成：手法、歌赋、禁针穴、十二经穴",
+      "access": [
+        "ctext.org",
+        "zh.wikisource.org"
+      ],
+      "for_acupuncture": true,
+      "note": "手法与禁忌的主要来源。四总穴歌、马丹阳天星十二穴均在此。",
+      "local_note": "T1 针灸大成 463 段（单源文本，含子午流注/针法/治症总要）+ T2 语料 77 条"
+    },
+    {
+      "id": "C-06",
+      "group": "classic",
+      "subgroup": "origin",
+      "title": "神应经",
+      "abbr": "神应经",
+      "era": "明·陈会",
+      "level": "T1",
+      "status": "have",
+      "locator_style": "篇名",
+      "worth": "针法、穴法歌诀",
+      "access": [],
+      "for_acupuncture": true,
+      "note": "待接入。优先级低于前五部。",
+      "local_note": "T1 神应经 56 段（单源文本）"
+    },
+    {
+      "id": "C-11",
+      "group": "classic",
+      "subgroup": "origin",
+      "title": "伤寒论",
+      "abbr": "伤寒",
+      "era": "汉·张仲景",
+      "level": "T1",
+      "status": "have",
+      "locator_style": "第 N 条",
+      "worth": "六经辨证框架",
+      "access": [
+        "ctext.org",
+        "zh.wikisource.org"
+      ],
+      "for_acupuncture": false,
+      "note": "主方药，非针灸。本系统借其辨证框架。",
+      "local_note": "T1 伤寒论 398 条（多源验证本，篇·条定位）+ T2 语料 1781 条"
+    },
+    {
+      "id": "C-12",
+      "group": "classic",
+      "subgroup": "origin",
+      "title": "金匮要略",
+      "abbr": "金匮",
+      "era": "汉·张仲景",
+      "level": "T1",
+      "status": "have",
+      "locator_style": "篇名（如「血痹虚劳病脉证并治」）",
+      "worth": "杂病辨证",
+      "access": [
+        "ctext.org",
+        "zh.wikisource.org"
+      ],
+      "for_acupuncture": false,
+      "note": "同上。",
+      "local_note": "T1 金匮要略方论 59 段（多源验证本）+ T2 语料 2725 条"
+    },
+    {
+      "id": "C-21",
+      "group": "classic",
+      "subgroup": "annotated",
+      "title": "黄帝内经素问校释",
+      "abbr": "素问校释",
+      "era": "人民卫生出版社",
+      "level": "T2",
+      "status": "todo",
+      "locator_style": "篇名＋页",
+      "worth": "版本核对、疑难字词",
+      "access": [],
+      "for_acupuncture": true,
+      "note": "纸质本，需人工录入关键条。"
+    },
+    {
+      "id": "C-22",
+      "group": "classic",
+      "subgroup": "annotated",
+      "title": "灵枢经校释",
+      "abbr": "灵枢校释",
+      "era": "人民卫生出版社",
+      "level": "T2",
+      "status": "todo",
+      "locator_style": "篇名＋页",
+      "worth": "版本核对",
+      "access": [],
+      "for_acupuncture": true,
+      "note": "纸质本。"
+    },
+    {
+      "id": "C-31",
+      "group": "classic",
+      "subgroup": "textbook",
+      "title": "针灸学（全国中医药行业高等教育规划教材）",
+      "abbr": "针灸学教材",
+      "era": "十四五/十五五规划",
+      "level": "T4",
+      "status": "have",
+      "locator_style": "章·节·穴名",
+      "worth": "穴位定位、深度、角度、禁忌、手法——**下针前必查这个**",
+      "access": [],
+      "for_acupuncture": true,
+      "note": "关键：须写明版次与年份。定位与深度以最新版为准。",
+      "local_note": "T2 针灸专题·经络腧穴教材 650 条（含针灸学内容）"
+    },
+    {
+      "id": "C-32",
+      "group": "classic",
+      "subgroup": "textbook",
+      "title": "经络腧穴学",
+      "abbr": "经络腧穴学",
+      "era": "十四五/十五五规划",
+      "level": "T4",
+      "status": "have",
+      "locator_style": "章·节",
+      "worth": "经络循行、腧穴归经、特定穴分类",
+      "access": [],
+      "for_acupuncture": true,
+      "note": "五俞、原络、郄、八会、下合等分类的教材依据。",
+      "local_note": "T2 针灸专题·经络腧穴教材 650 条（穴位定位/解剖/主治/配伍/刺灸法）"
+    },
+    {
+      "id": "C-33",
+      "group": "classic",
+      "subgroup": "textbook",
+      "title": "中医诊断学",
+      "abbr": "中诊教材",
+      "era": "十四五/十五五规划",
+      "level": "T4",
+      "status": "have",
+      "locator_style": "章·节",
+      "worth": "四诊、八纲、脏腑辨证框架",
+      "access": [],
+      "for_acupuncture": false,
+      "note": "辨证用，非取穴用。",
+      "local_note": "T2 语料 13 条，非全文"
+    },
+    {
+      "id": "C-34",
+      "group": "classic",
+      "subgroup": "textbook",
+      "title": "刺法灸法学",
+      "abbr": "刺灸法",
+      "era": "十四五/十五五规划",
+      "level": "T4",
+      "status": "have",
+      "locator_style": "章·节",
+      "worth": "手法、补泻、留针、禁忌、异常情况处理",
+      "access": [],
+      "for_acupuncture": true,
+      "note": "补泻手法与晕针处理的标准来源。",
+      "local_note": "T2 针灸专题·针刺手法 122 条"
+    },
+    {
+      "id": "M-01",
+      "group": "modern",
+      "subgroup": "textbook",
+      "title": "内科学（人民卫生出版社，第10版）",
+      "abbr": "内科学",
+      "era": "2022 第10版",
+      "level": "N4",
+      "status": "todo",
+      "locator_style": "章·节",
+      "worth": "泌尿、内分泌、风湿免疫等系统疾病的鉴别",
+      "access": [],
+      "note": "西医鉴别诊断的骨干教材。"
+    },
+    {
+      "id": "M-02",
+      "group": "modern",
+      "subgroup": "textbook",
+      "title": "外科学（人民卫生出版社）",
+      "abbr": "外科学",
+      "era": "最新版",
+      "level": "N4",
+      "status": "todo",
+      "locator_style": "章·节",
+      "worth": "泌尿外科、骨科相关",
+      "access": [],
+      "note": "待接入。"
+    },
+    {
+      "id": "M-03",
+      "group": "modern",
+      "subgroup": "textbook",
+      "title": "诊断学（人民卫生出版社）",
+      "abbr": "诊断学",
+      "era": "最新版",
+      "level": "N4",
+      "status": "todo",
+      "locator_style": "章·节",
+      "worth": "症状学、体格检查、辅助检查判读",
+      "access": [],
+      "note": "「症状→该查什么」的主要来源。"
+    },
+    {
+      "id": "M-04",
+      "group": "modern",
+      "subgroup": "textbook",
+      "title": "系统解剖学（人民卫生出版社）",
+      "abbr": "解剖学",
+      "era": "最新版",
+      "level": "N4",
+      "status": "todo",
+      "locator_style": "章·节",
+      "worth": "进针层次的解剖依据、危险结构（胸膜、血管、神经）",
+      "access": [],
+      "note": "**针刺安全的关键**：判断某穴下面有什么。"
+    },
+    {
+      "id": "M-05",
+      "group": "modern",
+      "subgroup": "textbook",
+      "title": "中医内科学（规划教材）",
+      "abbr": "中医内科",
+      "era": "十四五/十五五规划",
+      "level": "T4",
+      "status": "todo",
+      "locator_style": "章·节",
+      "worth": "病名、证型、治法对照",
+      "access": [],
+      "note": "注意：这是中医教材，但归在现代线查（便于与西医教材并列对照）。"
+    },
+    {
+      "id": "M-11",
+      "group": "modern",
+      "subgroup": "guideline",
+      "title": "中国泌尿外科疾病诊断治疗指南",
+      "abbr": "泌尿指南",
+      "era": "最新版",
+      "level": "N1",
+      "status": "todo",
+      "locator_style": "章·节",
+      "worth": "排尿异常、蛋白尿、血尿的鉴别与转诊标准",
+      "access": [],
+      "note": "**排尿问题的第一优先指南**。"
+    },
+    {
+      "id": "M-12",
+      "group": "modern",
+      "subgroup": "guideline",
+      "title": "中国甲状腺功能亢进症诊治指南",
+      "abbr": "甲亢指南",
+      "era": "最新版",
+      "level": "N1",
+      "status": "todo",
+      "locator_style": "章·节",
+      "worth": "「动则大汗+怕热+年轻男性」的标准排除",
+      "access": [],
+      "note": "对应主诉里的出汗异常。"
+    },
+    {
+      "id": "M-13",
+      "group": "modern",
+      "subgroup": "guideline",
+      "title": "中国2型糖尿病防治指南",
+      "abbr": "糖尿病指南",
+      "era": "最新版",
+      "level": "N1",
+      "status": "todo",
+      "locator_style": "章·节",
+      "worth": "多尿、体重变化的鉴别",
+      "access": [],
+      "note": ""
+    },
+    {
+      "id": "M-21",
+      "group": "modern",
+      "subgroup": "review",
+      "title": "Cochrane Library",
+      "abbr": "Cochrane",
+      "era": "持续更新",
+      "level": "N1",
+      "status": "todo",
+      "locator_style": "Review ID / DOI",
+      "worth": "针灸疗效的系统综述（含阴性结果）",
+      "access": [
+        "cochranelibrary.com"
+      ],
+      "note": "查针灸疗效时优先。**阴性结果同样重要。**"
+    },
+    {
+      "id": "M-22",
+      "group": "modern",
+      "subgroup": "review",
+      "title": "PubMed",
+      "abbr": "PubMed",
+      "era": "持续更新",
+      "level": "N2-N3",
+      "status": "online",
+      "locator_style": "PMID",
+      "worth": "原始研究",
+      "access": [
+        "pubmed.ncbi.nlm.nih.gov"
+      ],
+      "note": "进阶检索用。"
+    },
+    {
+      "id": "C-15",
+      "group": "classic",
+      "subgroup": "origin",
+      "title": "温病条辨",
+      "abbr": "温病条辨",
+      "era": "清·吴鞠通",
+      "level": "T1",
+      "status": "have",
+      "locator_style": "篇名+条号（上焦篇/中焦篇/下焦篇）",
+      "worth": "温病三焦辨证，卫气营血临床体系",
+      "local_note": "T1 温病条辨 152 段（validated_minor_variance）",
+      "for_acupuncture": false,
+      "note": "卫气营血与六经并列的温病线底本"
+    },
+    {
+      "id": "C-16",
+      "group": "classic",
+      "subgroup": "origin",
+      "title": "温热经纬",
+      "abbr": "温热经纬",
+      "era": "清·王孟英",
+      "level": "T1",
+      "status": "have",
+      "locator_style": "卷+篇",
+      "worth": "温病学说汇编，含温热论/湿热病篇",
+      "local_note": "T1 温热经纬 165 段 + 温热逢源 51 段 + 湿热病篇 13 段（单源本）",
+      "for_acupuncture": false,
+      "note": "温病线扩展底本"
+    },
+    {
+      "id": "C-17",
+      "group": "classic",
+      "subgroup": "origin",
+      "title": "针灸典籍扩展包（17 部）",
+      "abbr": "针灸扩展",
+      "era": "宋—清",
+      "level": "T1",
+      "status": "have",
+      "locator_style": "篇名",
+      "worth": "资生经/玉龙经/聚英/琼瑶神书(飞腾八法)/素难要旨/问对/集成/易学/逢源/杨敬斋/普济方针灸/金针秘传/铜人指穴/明堂灸经×2/针灸大全/百家歌赋",
+      "local_note": "T1 共 4017 段（TCM-Ancient-Books 单源文本）",
+      "for_acupuncture": true,
+      "note": "覆盖主要针灸流派：甲乙经体系、资生经体系、玉龙歌赋派、琼瑶神书飞腾八法、集成问对等明清各家"
+    }
+  ]
+}

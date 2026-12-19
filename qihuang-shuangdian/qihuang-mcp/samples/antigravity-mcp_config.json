@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "qihuang": {
+      "command": "node",
+      "args": ["qihuang-mcp/src/server.js"]
+    }
+  }
+}
